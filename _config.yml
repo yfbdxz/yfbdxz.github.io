@@ -1,0 +1,9 @@
+# 网站标题
+title: "我的第一个网站"
+# 网站描述
+description: "一个最小化的 Jekyll 网站"
+# 网站基础路径（对于用户名.github.io的仓库，通常是空的）
+baseurl: ""
+url: "https://你的用户名.github.io"
+# 使用的主题（使用默认的minima主题，GitHub Pages 自带支持）
+theme: minima
